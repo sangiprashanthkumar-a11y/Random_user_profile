@@ -1,0 +1,40 @@
+body {
+    background-color: lightblue;
+    font-family: Arial;
+    text-align: center;
+}
+.card{
+  background-color: white;
+    width: 300px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 15px;
+}
+.card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
+
+.card h1 {
+    color: darkblue;
+    font-size: 24px;
+}
+
+.card p {
+    color: gray;
+    font-size: 16px;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkblue;
+}
